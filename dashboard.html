@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 id="welcome"></h1>
+
+    <h2>Daftar Menu</h2>
+
+    <ul class="menu">
+        <li>
+            Nasi Goreng - Rp15.000 
+            <input type="number" id="nasi" value="0" min="0">
+        </li>
+
+        <li>
+            Mie Goreng - Rp12.000 
+            <input type="number" id="mie" value="0" min="0">
+        </li>
+
+        <li>
+            Es Teh - Rp5.000 
+            <input type="number" id="teh" value="0" min="0">
+        </li>
+    </ul>
+
+    <button onclick="hitungTotal()">Hitung Total</button>
+
+    <h3 id="total"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
